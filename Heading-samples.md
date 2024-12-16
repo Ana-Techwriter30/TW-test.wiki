@@ -1,7 +1,8 @@
 # TOC
 
-1.[Heading 1](#Heading 1)
-2.[Heading 2](##Heading 2)
+1. [Heading 1](#heading-1)
+
+2. [Heading 2](#heading-2)
 
 # Heading 1
 My text
