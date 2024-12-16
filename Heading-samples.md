@@ -21,8 +21,9 @@ My text
 
 writing samples
 
+# My Video
+
 <div align="left">
-    <a href="https://www.youtube.com/">
-        <img src="https://www.youtube.com/watch?v=-lcd1ixHqjE">
+    <a href="https://www.youtube.com/watch?v=-lcd1ixHqjE">
     </a>
 </div>
