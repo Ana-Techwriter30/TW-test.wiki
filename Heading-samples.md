@@ -24,6 +24,7 @@ writing samples
 # My Video
 
 <div align="left">
-    <a href="https://www.youtube.com/watch?v=-lcd1ixHqjE">
+    <a href="https://www.youtube.com/watch?v=AY3Yea6hBbI">
+        <img src="https://img.youtube.com/vi/AY3Yea6hBbI.jpg" style="width:100%;">
     </a>
 </div>
